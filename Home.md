@@ -29,7 +29,13 @@
 
 ### 資料
 
-[Excelで都道府県ランキングのデータを加工する](https://github.com/nsaku/kait2020/raw/master/200919_excel_todoran_format.pdf)<br/>
+[分散分析計算用Excel](https://github.com/nsaku/kait2020/raw/master/200918_anova.xlsx)<br/>
+[Excelで都道府県ランキングのデータを加工する](https://github.com/nsaku/kait2020/raw/master/200918_excel_todoran_format.pdf)<br/>
+
+## 4日目 (9月19日）：補足、発表会
+
+[第１３－１５回　補足、発表会](https://github.com/nsaku/kait2020/raw/master/200919_lecture13-15.pdf)<br/>
+
 
 # 主要なサイト
 
