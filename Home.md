@@ -6,7 +6,10 @@
 [第２回　統計の基本と用語](https://github.com/nsaku/kait2020/raw/master/200916_lecture2.pdf)<br/>
 [第３－４回　プログラミングの基礎、自習](https://github.com/nsaku/kait2020/raw/master/200916_lecture3-4.pdf)<br/>
 
-Googleアカウントとアンケートの作り方
+### 資料
+
+[Googleアカウントとアンケートの作り方](https://github.com/nsaku/kait2020/raw/master/200916_google_enquete.pdf)
+
 
 Excelの基本操作
 
