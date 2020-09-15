@@ -13,6 +13,24 @@
 [Pythonで平均値計算](https://github.com/nsaku/kait2020/raw/master/200916_python.pdf)<br/>
 身長データ
 
+## 2日目 (9月17日）：検定のこれだけは
+
+[第５回　区間推定、分布とその使い方](https://github.com/nsaku/kait2020/raw/master/200917_lecture5.pdf)<br/>
+[第６回　t検定](https://github.com/nsaku/kait2020/raw/master/200917_lecture6.pdf)<br/>
+[第７－８回　検定で注意すること、自習](https://github.com/nsaku/kait2020/raw/master/200917_lecture7-8.pdf)<br/>
+
+### 資料
+
+[Excelで分布を描く](https://github.com/nsaku/kait2020/raw/master/200917_excel_dist.pdf)<br/>
+
+## 3日目 (9月18日）：分散分析と多変量解析の雰囲気
+
+[第９－１２回　分散分析、相関、主成分分析、他の多変量解析](https://github.com/nsaku/kait2020/raw/master/200919_lecture9-12.pdf)<br/>
+
+### 資料
+
+[Excelで都道府県ランキングのデータを加工する](https://github.com/nsaku/kait2020/raw/master/200919_excel_todoran_format.pdf)<br/>
+
 # 主要なサイト
 
 [リンク公開用（要PW）](http://nozomu.sakura.ne.jp/kait2020/)<br/>
