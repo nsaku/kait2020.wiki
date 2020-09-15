@@ -11,3 +11,7 @@ Googleアカウントとアンケートの作り方
 Excelの基本操作
 
 Pythonで平均値計算
+
+## 主要なサイト
+
+[リンク公開用（要PW）](http://nozomu.sakura.ne.jp/kait2020/)
