@@ -8,13 +8,12 @@
 
 ### 資料
 
-[Googleアカウントとアンケートの作り方](https://github.com/nsaku/kait2020/raw/master/200916_google_enquete.pdf)
-
-
-Excelの基本操作
-
-Pythonで平均値計算
+[Googleアカウントとアンケートの作り方](https://github.com/nsaku/kait2020/raw/master/200916_google_enquete.pdf)<br/>
+[Excelの基本操作](https://github.com/nsaku/kait2020/raw/master/200916_excel_basic.pdf)<br/>
+[Pythonで平均値計算](https://github.com/nsaku/kait2020/raw/master/200916_python.pdf)<br/>
 
 ## 主要なサイト
 
 [リンク公開用（要PW）](http://nozomu.sakura.ne.jp/kait2020/)
+
+
