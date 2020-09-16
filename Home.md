@@ -11,7 +11,7 @@
 [Googleアカウントとアンケートの作り方](https://github.com/nsaku/kait2020/raw/master/200916_google_enquete.pdf)<br/>
 [Excelの基本操作](https://github.com/nsaku/kait2020/raw/master/200916_excel_basic.pdf)<br/>
 [Pythonで平均値計算](https://github.com/nsaku/kait2020/raw/master/200916_python.pdf)<br/>
-身長データ
+[身長データ(要PW)](https://github.com/nsaku/kait2020/raw/master/200916_shincho.zip)
 
 ## 2日目 (9月17日）：検定のこれだけは
 
