@@ -31,6 +31,8 @@
 
 [分散分析計算用Excel](https://github.com/nsaku/kait2020/raw/master/200918_anova.xlsx)<br/>
 [Excelで都道府県ランキングのデータを加工する](https://github.com/nsaku/kait2020/raw/master/200918_excel_todoran_format.pdf)<br/>
+[（参考）MetaboAnalystによる多変量解析](https://github.com/nsaku/kait2020/raw/master/200918_metaboanalyst.pdf)<br/>
+
 
 ## 4日目 (9月19日）：補足、発表会
 
