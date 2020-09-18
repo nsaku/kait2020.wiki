@@ -22,6 +22,7 @@
 ### 資料
 
 [Excelで分布を描く](https://github.com/nsaku/kait2020/raw/master/200917_excel_dist.pdf)<br/>
+[検定・分布のExcel計算例](https://github.com/nsaku/kait2020/raw/master/200917_kentei_bunpu.xlsx)<br/>
 
 ## 3日目 (9月18日）：分散分析と多変量解析の雰囲気
 
