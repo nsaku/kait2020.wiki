@@ -33,7 +33,7 @@
 
 [分散分析計算用Excel](https://github.com/nsaku/kait2020/raw/master/200918_anova.xlsx)<br/>
 [Excelで都道府県ランキングのデータを加工する](https://github.com/nsaku/kait2020/raw/master/200918_excel_todoran_format.pdf)<br/>
-
+[Excelで都道府県ランキングのデータを加工している例。散布図と相関係数の計算](https://github.com/nsaku/kait2020/raw/master/200918_todoran.xlsx)<br/>
 [お好みアンケート集計結果（要PW）](https://github.com/nsaku/kait2020/raw/master/200918_okonomi.zip)<br/>
 [（参考）MetaboAnalystによる多変量解析](https://github.com/nsaku/kait2020/raw/master/200918_metaboanalyst.pdf)<br/>
 
