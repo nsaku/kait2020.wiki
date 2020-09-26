@@ -44,7 +44,10 @@
 
 [第１３－１５回　補足、発表会](https://github.com/nsaku/kait2020/raw/master/200919_lecture13-15.pdf)<br/>
 
-[発表会スライド（zipファイル4.3 MB、要PW）](https://github.com/nsaku/kait2020/raw/master/200919_happyo_slides.zip)<br/>
+### 9月26日更新<br/>
+発表会お疲れさまでした！
+
+[各班の発表会スライド（zipファイル4.3 MB、要PW）](https://github.com/nsaku/kait2020/raw/master/200919_happyo_slides.zip)<br/>
 
 # 主要なサイト
 
